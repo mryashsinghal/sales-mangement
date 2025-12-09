@@ -11,7 +11,7 @@ export default function Sidebar() {
           </div>
           <div>
             <div className="text-sm font-semibold">Vault</div>
-            <div className="text-xs text-gray-500">Anurag Yadav</div>
+            <div className="text-xs text-gray-500">Yash Singhal</div>
           </div>
           <div className="ml-auto text-gray-400 text-sm">▾</div>
         </div>
@@ -21,21 +21,21 @@ export default function Sidebar() {
           <ul className="space-y-1 text-sm">
             <li>
               <button className="w-full text-left flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-50">
-                <span className="w-7 h-7 rounded-full bg-gray-200 flex items-center justify-center text-xs">🏠</span>
+                <span className="w-7 h-7 rounded-full bg-gray-200 flex items-center justify-center text-xs">D</span>
                 <span className="flex-1">Dashboard</span>
               </button>
             </li>
 
             <li>
               <button className="w-full text-left flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-50">
-                <span className="w-7 h-7 rounded-full bg-gray-200 flex items-center justify-center text-xs">🔗</span>
+                <span className="w-7 h-7 rounded-full bg-gray-200 flex items-center justify-center text-xs">N</span>
                 <span className="flex-1">Nexus</span>
               </button>
             </li>
 
             <li>
               <button className="w-full text-left flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-50">
-                <span className="w-7 h-7 rounded-full bg-gray-200 flex items-center justify-center text-xs">➕</span>
+                <span className="w-7 h-7 rounded-full bg-gray-200 flex items-center justify-center text-xs">I</span>
                 <span className="flex-1">Intake</span>
               </button>
             </li>
