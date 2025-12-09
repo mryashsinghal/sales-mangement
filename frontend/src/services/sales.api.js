@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api", // Update if deployed
+  baseURL: "https://sales-mangement-backend.onrender.com/api", // Update if deployed
 });
 
 export const fetchSales = async (params) => {
