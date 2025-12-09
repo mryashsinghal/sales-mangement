@@ -1,4 +1,4 @@
-# 🏗 **System Architecture — Sales Analytics Dashboard**
+# **System Architecture — Sales Analytics Dashboard**
 
 ---
 
@@ -6,7 +6,7 @@
 
 The backend is built using **Node.js + Express + MongoDB** following a modular and scalable service-based architecture.
 
-### 🔹 Key Backend Components
+### Key Backend Components
 
 | Layer          | Responsibility                                               |
 | -------------- | ------------------------------------------------------------ |
@@ -17,7 +17,7 @@ The backend is built using **Node.js + Express + MongoDB** following a modular a
 | `models/`      | Mongoose schema + MongoDB collection mapping                 |
 | `scripts/`     | One-time CSV import job                                      |
 
-### 🔹 Backend Features
+### Backend Features
 
 - CSV dataset imported to MongoDB **once** (no CSV access during runtime)
 - Highly optimized queries using MongoDB aggregation pipeline
@@ -31,7 +31,7 @@ The backend is built using **Node.js + Express + MongoDB** following a modular a
 
 The frontend is built using **React** with **component-based UI** and **state-driven dashboard visualization**.
 
-### 🔹 Key Frontend Components
+### Key Frontend Components
 
 | Component          | Responsibility                          |
 | ------------------ | --------------------------------------- |
@@ -42,7 +42,7 @@ The frontend is built using **React** with **component-based UI** and **state-dr
 | `SearchBar.jsx`    | Search customer by name or phone        |
 | `Pagination.jsx`   | Next/Prev page navigation               |
 
-### 🔹 Frontend Behaviour
+### Frontend Behaviour
 
 - Search, filters, pagination, and sorting update the backend query params
 - API responses dynamically update:
@@ -154,7 +154,7 @@ frontend/
 
 ---
 
-## ✔ Final Notes
+##  Final Notes
 
 - Database import is **one-time** → runtime never loads CSV
 - Fully functional with **large datasets**
