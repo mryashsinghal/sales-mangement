@@ -14,7 +14,7 @@ This project is a full-stack Sales Dashboard application built to analyze retail
 | Backend          | Node.js, Express.js, Mongoose                                      |
 | Database         | MongoDB                                                            |
 | CSV Parsing      | csv-parser                                                         |
-| Deployment Ready | Vercel (Frontend), Render / Railway / EC2 (Backend), MongoDB Atlas |
+| Deployment Ready | Render(Frontend), Render(Backend), MongoDB Atlas |
 
 ---
 
@@ -60,7 +60,7 @@ if (filters.region?.length) query.customer_region = { $in: filters.region };
 
 ---
 
-### ↕ **5. Sorting Implementation Summary**
+###  **5. Sorting Implementation Summary**
 
 Sorting supports:
 
